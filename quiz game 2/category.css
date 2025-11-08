@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #ff7b00, #ffa733);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.logo span {
+  background: #fff;
+  color: #ff7b00;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  opacity: 0.8;
+}
+
+/* Category Section */
+.category-container {
+  flex: 1;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.category-container h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.category-container p {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.cat-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ff7b00;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.cat-card:hover {
+  background: #ff7b00;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+/* ---------------- SIMPLE FOOTER (for all inner pages) ---------------- */
+.simple-footer {
+  background: linear-gradient(120deg, #ff7b00, #ffa733);
+  color: #fff;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.simple-footer strong {
+  color: #fff;
+}
+
+/* Watermark-like fade effect */
+.simple-footer {
+  background: linear-gradient(120deg, rgba(255,123,0,0.85), rgba(255,167,51,0.85));
+  backdrop-filter: blur(2px);
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz - Quiz Game</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Quiz<span>Game</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </header>
+
+  <section class="quiz-container">
+    <h2 id="categoryTitle">Category: </h2>
+
+    <!-- 🕒 Timer Display -->
+    <div id="timerBox">Time Left: <span id="timer">15</span> sec</div>
+
+    <div id="quizBox">
+      <div id="questionBox"></div>
+      <div id="optionsBox"></div>
+      <button id="nextBtn" class="btn">Next Question</button>
+      <div id="progress"></div>
+    </div>
+
+  
+<div id="resultBox" class="hidden result-section">
+  <h2>Quiz Completed 🎉</h2>
+  <p id="scoreText"></p>
+
+  <div class="result-summary">
+    <canvas id="scoreChart"></canvas>
+  </div>
+
+  <div class="result-buttons">
+    <button id="goHome" class="btn">🏠 Go to Home</button>
+    <button id="seeLeaderboard" class="btn secondary">🏆 View Leaderboard</button>
+  </div>
+</div>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  </section>
+
+  <footer class="simple-footer">
+  <p>© 2025 Quiz Game | Designed by <strong>Bhagirath Sharma</strong> & <strong>Ankit Yadav</strong></p>
+</footer>
+
+<div id="chat-float">
+  <a href="chatbot.html" title="Chat with Assistant 🤖">💬</a>
+</div>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>

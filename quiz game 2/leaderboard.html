@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard - Quiz Game</title>
+  <link rel="stylesheet" href="leaderboard.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Quiz<span>Game</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="category.html">Categories</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </header>
+
+  <section class="leaderboard-container">
+    <h2>🏆 Quiz Leaderboard</h2>
+    <p>See the top scorers and challenge yourself to beat them!</p>
+
+    <table class="leaderboard-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Score</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboardBody">
+        <!-- Dynamic data will be inserted here -->
+      </tbody>
+    </table>
+
+    <button id="clearScores" class="btn">Clear Leaderboard</button>
+  </section>
+
+  <footer class="simple-footer">
+  <p>© 2025 Quiz Game | Designed by <strong>Bhagirath Sharma</strong> & <strong>Ankit Yadav</strong></p>
+</footer>
+
+  <script src="leaderboard.js"></script>
+</body>
+</html>

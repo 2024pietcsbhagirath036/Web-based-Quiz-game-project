@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Assistant Chatbot</title>
+  <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+  <header class="chat-header">
+    <h1>🤖 Quiz Assistant Chatbot</h1>
+    <p>Your personal guide for Quiz Game!</p>
+  </header>
+
+  <!-- Frequently Asked Questions -->
+  <section class="faq-section">
+    <h2>📚 Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq">
+        <h3>🧠 How to play the quiz?</h3>
+        <p>Login or register first, then select a category and start answering questions.</p>
+      </div>
+      <div class="faq">
+        <h3>📝 How many questions are there?</h3>
+        <p>Each quiz has 5 randomly selected questions from 20 available per category.</p>
+      </div>
+      <div class="faq">
+        <h3>💾 How is my score saved?</h3>
+        <p>Your score is automatically saved in the leaderboard after each quiz.</p>
+      </div>
+      <div class="faq">
+        <h3>🎯 Can I retake the quiz?</h3>
+        <p>Yes! You can play again; each time new random questions are selected.</p>
+      </div>
+      <div class="faq">
+        <h3>🏆 What is the leaderboard?</h3>
+        <p>The leaderboard displays all players with their top quiz scores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chatbot Section -->
+  <section class="chatbot-container">
+    <div class="chat-window">
+      <div id="chatMessages" class="chat-messages">
+        <div class="bot-msg">👋 Hello! I'm your Quiz Assistant. How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your question here..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="chat-footer">
+    <p>© 2025 Quiz Game | Designed by <strong>Bhagirath Sharma</strong> & <strong>Ankit Yadav</strong></p>
+  </footer>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>
